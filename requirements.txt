@@ -1,0 +1,12 @@
+ibm-watsonx-ai==0.2.6
+ibm-watson-machine-learning
+langchain==0.1.16
+langchain-ibm==0.1.4
+langchain-community
+transformers==4.41.2
+huggingface-hub==0.23.4
+sentence-transformers==2.7.0
+chromadb
+python-dotenv
+wget==3.2
+torch --index-url https://download.pytorch.org/whl/cpu
